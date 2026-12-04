@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rillzy Dex · Link Bio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', system-ui, monospace, sans-serif;
+    }
+
+    :root {
+      --aurora-1: #00F5FF;
+      --aurora-2: #FF00FF;
+      --aurora-3: #7C3AED;
+      --aurora-4: #22c55e;
+      --glass: rgba(255,255,255,0.12);
+      --glass-border: rgba(255,255,255,0.25);
+      --teks: #ffffff;
+      --teks-lembut: #c8c8ff;
+      --bauhaus-merah: #ED2939;
+      --bauhaus-kuning: #FFE600;
+      --bauhaus-biru: #0033A0;
+    }
+
+    body {
+      min-height: 100vh;
+      padding: 3rem 1.2rem;
+      background: 
+        linear-gradient(135deg, var(--aurora-1), var(--aurora-2), var(--aurora-3), var(--aurora-4));
+      background-size: 400% 400%;
+      animation: auroraMove 7s ease infinite;
+    }
+
+    @keyframes auroraMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      max-width: 420px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .avatar {
+      width: 90px;
+      height: 90px;
+      border-radius: 28px;
+      background: var(--glass);
+      border: 2px solid var(--glass-border);
+      backdrop-filter: blur(14px);
+      box-shadow: 4px 4px 0 var(--bauhaus-merah), -3px -3px 0 var(--bauhaus-biru);
+      margin: 0 auto 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      color: var(--teks);
+      font-weight: 700;
+      font-family: monospace;
+      image-rendering: pixelated;
+    }
+
+    .nama {
+      font-size: 1.6rem;
+      font-weight: 800;
+      margin-bottom: 0.3rem;
+      background: linear-gradient(90deg, var(--aurora-1), var(--aurora-2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 2px 2px #00000055;
+    }
+
+    .username {
+      font-size: 1rem;
+      color: var(--teks);
+      margin-bottom: 1rem;
+      font-family: monospace;
+    }
+
+    .bio {
+      font-size: 0.9rem;
+      color: var(--teks-lembut);
+      margin-bottom: 2rem;
+      line-height: 1.7;
+      border: dashed 1px rgba(255,255,255,0.35);
+      padding: 12px;
+      border-radius: 22px;
+      backdrop-filter: blur(8px);
+    }
+
+    .section-title {
+      font-size: 0.9rem;
+      color: var(--teks);
+      margin: 2rem 0 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      font-weight: 700;
+      font-family: monospace;
+    }
+
+    .link-item {
+      display: block;
+      background: var(--glass);
+      color: var(--teks);
+      text-decoration: none;
+      padding: 1.1rem 1.2rem;
+      border-radius: 26px;
+      margin-bottom: 1rem;
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(16px);
+      transition: all 0.25s ease;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.18);
+    }
+
+    .link-item:hover {
+      border-color: #ffffff;
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 0 22px var(--aurora-1);
+    }
+
+    .link-item:active {
+      transform: translateY(0) scale(1);
+    }
+
+    .link-item .judul {
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+      font-family: monospace;
+    }
+
+    .link-item .harga {
+      color: var(--aurora-1);
+      font-size: 0.95rem;
+    }
+
+    footer {
+      margin-top: 3rem;
+      font-size: 0.8rem;
+      color: var(--teks);
+      font-family: monospace;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="avatar">RD</div>
+    <div class="nama">RILLZY DEX</div>
+    <div class="username">@rillzydex</div>
+    <div class="bio">Claude & AI Agent Skills · 3D VS Code Coding Typography & Reference Video Cloner · Instant Download<br>📩 moonstarstore001@gmail.com</div>
+
+    <div class="section-title">Produk Digital</div>
+
+    <a href="claude-ai-skill.html" class="link-item">
+      <div class="judul">Claude & AI Skill — VS Code 3D Coding Typography + Reference Video Cloner</div>
+      <div class="harga">IDR 17,000</div>
+    </a>
+
+    <a href="video-cloner.html" class="link-item">
+      <div class="judul">Reference Video Cloner — Duplicate Video Reference</div>
+      <div class="harga">IDR 15,000</div>
+    </a>
+
+    <a href="vscode-typography.html" class="link-item">
+      <div class="judul">VS Code 3D Coding Typography — Aesthetic Coding View</div>
+      <div class="harga">IDR 12,000</div>
+    </a>
+
+    <footer>
+      <p>Link Bio Rillzy Dex · Tanpa Iklan</p>
+    </footer>
+  </div>
+</body>
+</html>
